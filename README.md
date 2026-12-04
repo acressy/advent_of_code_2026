@@ -1,4 +1,4 @@
-# advent_of_code_2025
+# advent_of_code_2026
 Helping the elves decorate the North Pole for Christmas☃️🎄  
 https://adventofcode.com/2026  
 A goal for this year is to learn new packages that I don't typically use.
