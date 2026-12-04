@@ -1,0 +1,2 @@
+Starting at a red waypoint, what distance would the program cause the robot to travel?
+3397

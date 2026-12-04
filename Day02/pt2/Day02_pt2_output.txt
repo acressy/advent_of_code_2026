@@ -1,0 +1,2 @@
+what distance would the rearranged program cause the robot to travel?
+5515
